@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+.vs/
+
+# Generated decks from analyzed repos are output, not source — explain-repo writes
+# slides/<repo-id>/index.tsx per analysis. Ignore every deck folder under slides/
+# EXCEPT the bundled example deck (getting-started). slides/.folders.json and other
+# loose files under slides/ stay tracked (this only matches directories).
+slides/*/
+!slides/getting-started/
